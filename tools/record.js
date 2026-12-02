@@ -27,13 +27,15 @@ if (!URL) { console.error('Set CS_URL to the CloudStack UI address'); process.ex
     await w(1100 + hold)
     await p.evaluate(() => { document.documentElement.style.transform = 'scale(1)' })
     await w(1200)
+    await p.evaluate(() => { const h = document.documentElement; h.style.transition = ''; h.style.transform = '' })
   }
-  const dismiss = () => p.evaluate(() => document.querySelectorAll('.ant-notification-notice, .button-clear-notification').forEach(n => n.remove()))
+  // hide popups with a style rule; removing them from the page breaks the UI
+  const dismiss = () => p.addStyleTag({ content: '.ant-notification, .button-clear-notification { display: none !important; }' })
 
   // login page
   await p.goto(URL); await p.waitForSelector('#form_item_username'); await w(1200); await dismiss()
-  await w(3500)
-  await zoomTo([720, 40], 2.4, 2500)
+  await w(2500)
+  await zoomTo([720, 40], 2.4, 2000)
   await zoomTo('.user-layout-container', 1.5, 1800)
   await zoomTo([230, 650], 2.2, 2200)
   await p.click('#form_item_username'); await p.keyboard.type(process.env.CS_USER || 'admin', { delay: 90 })
@@ -58,7 +60,7 @@ if (!URL) { console.error('Set CS_URL to the CloudStack UI address'); process.ex
   await zoomTo('.exception img, img[src*="data:image"] >> nth=0', 1.8, 2000)
 
   // dark mode
-  await p.goto(URL + '#/dashboard'); await w(2500)
+  await p.goto(URL + '#/dashboard'); await p.waitForSelector('.dashboard-card'); await w(2000)
   await p.click('.handler-container button'); await w(1300)
   await p.locator('input[name="themeGroup"][value="dark"]').check({ force: true }); await w(1300)
   await p.click('.handler-container button').catch(() => {}); await w(4000)

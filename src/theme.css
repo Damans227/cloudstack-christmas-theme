@@ -24,7 +24,6 @@
   --x-ink-soft: #4b5a54;
   --x-line: #e6dcc6;
   --x-card: #fffdf8;
-  --x-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
   --x-link: #1b644c;
   --x-text-2: #4b5a54;
   /* set to 0 to switch the falling snow off */
@@ -184,9 +183,9 @@ body.dark-mode section.layout.ant-layout::after { opacity: calc(var(--x-snow) * 
   z-index: 4;
   bottom: 14px;
   color: var(--x-pine-800);
-  font-family: var(--x-serif);
-  font-size: 18px;
-  letter-spacing: .8px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: .3px;
   text-shadow: 0 0 10px #fff, 0 0 2px #fff;
 }
 #userLayout .user-layout-footer label {
@@ -407,8 +406,8 @@ footer .footer a { color: var(--x-link) !important; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--x-serif);
-  font-size: 15px;
+  font-size: 14px;
+  font-weight: 600;
   color: var(--x-berry-600);
   margin-bottom: 4px;
 }

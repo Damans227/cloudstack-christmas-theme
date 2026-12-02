@@ -2,6 +2,10 @@
 
 A Christmas theme for the Apache CloudStack UI. It covers the whole UI, from the login page to the dashboard, lists, forms and error pages, and it all looks like one theme.
 
+## See it
+
+A short walkthrough: [docs/walkthrough.mp4](docs/walkthrough.mp4)
+
 ## What you get
 
 - Login page with a night sky, falling snow, a string of lights, snowy trees, a cabin and a snowman. The login box is wrapped like a gift.
