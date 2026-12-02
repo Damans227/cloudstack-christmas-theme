@@ -1,0 +1,19 @@
+{
+  "name": "cloudstack-christmas-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Christmas theme for the Apache CloudStack UI. Snow, lights, evergreen and gold.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "art": "node tools/art.js && node tools/mascot.js",
+    "build": "node tools/art.js && node tools/mascot.js && node tools/build.js",
+    "shots": "node tools/shoot.js shots",
+    "contrast": "node tools/contrast.js",
+    "record": "node tools/record.js"
+  },
+  "devDependencies": {
+    "lightningcss": "^1.33.0",
+    "playwright": "^1.65.2",
+    "svgo": "^3.3.5"
+  }
+}

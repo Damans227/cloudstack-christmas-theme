@@ -1,0 +1,25 @@
+{
+  "appTitle": "CloudStack",
+  "loginFooter": "<span class=\"x-greeting\">Season's Greetings</span>",
+  "footer": "<div class=\"x-footer-greet\">Happy holidays from your cloud team</div><div>Licensed under the <a href='http://www.apache.org/licenses/' target='_blank'>Apache License</a>, Version 2.0.</div>",
+  "theme": {
+    "@primary-color": "#b8263a",
+    "@link-color": "#1b644c",
+    "@link-hover-color": "#b8263a",
+    "@processing-color": "#c9a24a",
+    "@success-color": "#24785a",
+    "@loading-color": "#b8263a",
+    "@navigation-background-color": "#0f3d30",
+    "@logo-background-color": "#fbf7ee",
+    "@mini-logo-background-color": "#fbf7ee",
+    "@navigation-text-color": "rgba(251, 247, 238, 0.82)",
+    "@project-nav-background-color": "#7c1220",
+    "@project-nav-text-color": "rgba(251, 247, 238, 0.85)",
+    "@border-radius-base": "8px"
+  },
+  "error": {
+    "403": "asset:error-403.svg",
+    "404": "asset:error-404.svg",
+    "500": "asset:error-500.svg"
+  }
+}
