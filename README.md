@@ -4,7 +4,9 @@ A Christmas theme for the Apache CloudStack UI. It covers the whole UI, from the
 
 ## See it
 
-A short walkthrough: [docs/walkthrough.mp4](docs/walkthrough.mp4)
+![CloudStack Christmas theme](docs/walkthrough.gif)
+
+Full walkthrough: [docs/walkthrough.mp4](docs/walkthrough.mp4)
 
 ## What you get
 
